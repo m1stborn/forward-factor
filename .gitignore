@@ -1,0 +1,32 @@
+# Data lives in misty and is reached through symlinks in data/. Committing a
+# symlink would commit a pointer into a path that only exists on this machine,
+# so the whole directory is ignored except its README, which is what explains
+# the links to anyone who clones this.
+data/*
+!data/README.md
+
+# Reports are the tracked artifact of this repo — reports/ is deliberately NOT
+# ignored, unlike misty's outputs/. Scratch runs are.
+reports/scratch/
+reports/**/*.tmp
+
+# Snapshots: the bytes stay out of git, the record of them stays in. A ~28 MB
+# pair of parquets per snapshot would bloat the history within a month, and the
+# provenance JSON carries what a reader actually needs — which runs, which
+# symbols, which date range, and a sha256 per source file so a parquet found on
+# disk can be proved to be the one a result was computed from.
+#
+# That makes the parquet irreplaceable rather than reproducible: once misty
+# regenerates its stage outputs, nothing can rebuild it. Back it up like data,
+# not like a build artifact.
+datasets/*.parquet
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+nohup.out
+
+.venv/
+.env

@@ -1,0 +1,430 @@
+{
+  "snapshot": "2026-08-17",
+  "built_at": "2026-08-17T17:41:38.297555+00:00",
+  "misty_commit": "f24482b3caee6d0f5e766a3d88d8fd2bf5036263-dirty",
+  "tables": {
+    "candidates": {
+      "path": "ff_candidates_2026-08-17.parquet",
+      "bytes": 21916878,
+      "rows": 1429024,
+      "runs": [
+        "ff_30_60_buf5",
+        "ff_30_90_buf5",
+        "ff_60_90_buf5",
+        "ff_quotes_30_60_buf5",
+        "ff_quotes_30_60_buf5_vol10k",
+        "ff_quotes_30_60_buf5_vol10k_noearn",
+        "ff_quotes_30_60_buf5_vol10k_noearn_xearn2",
+        "ff_quotes_30_90_buf5",
+        "ff_quotes_30_90_buf5_vol10k",
+        "ff_quotes_30_90_buf5_vol10k_noearn",
+        "ff_quotes_30_90_buf5_vol10k_noearn_xearn2",
+        "ff_quotes_60_90_buf5",
+        "ff_quotes_60_90_buf5_vol10k",
+        "ff_quotes_60_90_buf5_vol10k_noearn",
+        "ff_quotes_60_90_buf5_vol10k_noearn_xearn2",
+        "index_30_60_buf5"
+      ],
+      "symbols": [
+        "AAPL",
+        "AES",
+        "AIG",
+        "AMD",
+        "AMZN",
+        "ANF",
+        "APA",
+        "AVGO",
+        "BA",
+        "BAC",
+        "CAT",
+        "CCL",
+        "CMG",
+        "COF",
+        "COIN",
+        "DIS",
+        "DLTR",
+        "EA",
+        "EBAY",
+        "F",
+        "FB",
+        "FSLR",
+        "GILD",
+        "GLW",
+        "GOOGL",
+        "INTC",
+        "IWM",
+        "JBLU",
+        "JPM",
+        "KO",
+        "LLY",
+        "LRCX",
+        "MA",
+        "MARA",
+        "META",
+        "MO",
+        "MS",
+        "MSFT",
+        "MU",
+        "NVDA",
+        "PFE",
+        "PG",
+        "PLUG",
+        "QQQ",
+        "RIVN",
+        "SOFI",
+        "SPY",
+        "SWKS",
+        "T",
+        "TDOC",
+        "TSLA",
+        "TXN",
+        "UAA",
+        "W",
+        "WDAY",
+        "WMT",
+        "XOM"
+      ],
+      "n_symbols": 57,
+      "date_min": "2016-01-04",
+      "date_max": "2026-08-07"
+    },
+    "roundtrips": {
+      "path": "ff_roundtrips_2026-08-17.parquet",
+      "bytes": 6262021,
+      "rows": 133167,
+      "runs": [
+        "ff_30_60_buf5_chains",
+        "ff_30_90_buf5_chains",
+        "ff_60_90_buf5_chains",
+        "ff_quotes_30_60_buf5_quotes",
+        "ff_quotes_30_60_buf5_vol10k_noearn_quotes",
+        "ff_quotes_30_60_buf5_vol10k_noearn_xearn2_quotes",
+        "ff_quotes_30_60_buf5_vol10k_quotes",
+        "ff_quotes_30_90_buf5_quotes",
+        "ff_quotes_30_90_buf5_vol10k_noearn_quotes",
+        "ff_quotes_30_90_buf5_vol10k_noearn_xearn2_quotes",
+        "ff_quotes_30_90_buf5_vol10k_quotes",
+        "ff_quotes_60_90_buf5_quotes",
+        "ff_quotes_60_90_buf5_vol10k_noearn_quotes",
+        "ff_quotes_60_90_buf5_vol10k_noearn_xearn2_quotes",
+        "ff_quotes_60_90_buf5_vol10k_quotes"
+      ],
+      "symbols": [
+        "AAPL",
+        "AES",
+        "AIG",
+        "AMD",
+        "AMZN",
+        "ANF",
+        "APA",
+        "AVGO",
+        "BA",
+        "BAC",
+        "CAT",
+        "CCL",
+        "CMG",
+        "COF",
+        "COIN",
+        "DIS",
+        "DLTR",
+        "EA",
+        "EBAY",
+        "F",
+        "FB",
+        "FSLR",
+        "GILD",
+        "GLW",
+        "GOOGL",
+        "INTC",
+        "IWM",
+        "JBLU",
+        "JPM",
+        "KO",
+        "LLY",
+        "LRCX",
+        "MA",
+        "MARA",
+        "META",
+        "MO",
+        "MS",
+        "MSFT",
+        "MU",
+        "NVDA",
+        "PFE",
+        "PG",
+        "PLUG",
+        "QQQ",
+        "RIVN",
+        "SOFI",
+        "SPY",
+        "SWKS",
+        "T",
+        "TDOC",
+        "TSLA",
+        "TXN",
+        "UAA",
+        "W",
+        "WDAY",
+        "WMT",
+        "XOM"
+      ],
+      "n_symbols": 57,
+      "date_min": "2016-01-13",
+      "date_max": "2026-08-06"
+    }
+  },
+  "sources": {
+    "stage0": [
+      {
+        "file": "candidates_ff_30_60_buf5.csv",
+        "run": "ff_30_60_buf5",
+        "rows": 65992,
+        "bytes": 6147690,
+        "sha256": "975a390f331daf3f9062ede461d08a73e15c906b1779fa847685b0bd3b4a19f5",
+        "mtime": "2026-08-12T18:29:01.325655+00:00"
+      },
+      {
+        "file": "candidates_ff_30_90_buf5.csv",
+        "run": "ff_30_90_buf5",
+        "rows": 65992,
+        "bytes": 5044357,
+        "sha256": "3a33bf7f769bb89cdf8d2ad10c12d5ab2cdb7da1f5c7bfc0e9d22a701aad43d8",
+        "mtime": "2026-08-12T18:35:43.717962+00:00"
+      },
+      {
+        "file": "candidates_ff_60_90_buf5.csv",
+        "run": "ff_60_90_buf5",
+        "rows": 65992,
+        "bytes": 4927870,
+        "sha256": "bfc07a7d65973b88b1b06f253016a16bdf6c76e85d7f2ad83df1ad3a5ac4731f",
+        "mtime": "2026-08-12T18:41:39.688089+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_60_buf5.csv",
+        "run": "ff_quotes_30_60_buf5",
+        "rows": 56480,
+        "bytes": 5297652,
+        "sha256": "b4d6c45c12527b55a77f8b80a38848be8357216f8d532d9fefc6b8dd1c60a2f1",
+        "mtime": "2026-08-13T05:08:22.866569+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_60_buf5_vol10k.csv",
+        "run": "ff_quotes_30_60_buf5_vol10k",
+        "rows": 142193,
+        "bytes": 14850764,
+        "sha256": "cd8cf46c0e6ca83c04b611a67ae5e7a11a67604834000d076ac09d2e2fb4bb6a",
+        "mtime": "2026-08-17T02:53:52.080908+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_60_buf5_vol10k_noearn.csv",
+        "run": "ff_quotes_30_60_buf5_vol10k_noearn",
+        "rows": 143809,
+        "bytes": 18652232,
+        "sha256": "d3bf1d9ac896f1e8f0d55d690fd805a4e8f867209ff679c5222bf1e6af03896b",
+        "mtime": "2026-08-17T08:06:25.399855+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_60_buf5_vol10k_noearn_xearn2.csv",
+        "run": "ff_quotes_30_60_buf5_vol10k_noearn_xearn2",
+        "rows": 64560,
+        "bytes": 10123199,
+        "sha256": "e58f27196cf4088160410dd4b3daf9ffa10487761035a0e53143dec4ff27f974",
+        "mtime": "2026-08-13T15:19:24.509598+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_90_buf5.csv",
+        "run": "ff_quotes_30_90_buf5",
+        "rows": 56934,
+        "bytes": 4362373,
+        "sha256": "11b19845c4112921abea56f801d63c713e8f178731a83d4487ada72fa3c20476",
+        "mtime": "2026-08-13T05:14:00.357174+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_90_buf5_vol10k.csv",
+        "run": "ff_quotes_30_90_buf5_vol10k",
+        "rows": 142268,
+        "bytes": 12975046,
+        "sha256": "193596c6fcad1bc035d1e14933d6fc998130345557676f7bb934e36ef5250157",
+        "mtime": "2026-08-17T03:13:56.006233+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_90_buf5_vol10k_noearn.csv",
+        "run": "ff_quotes_30_90_buf5_vol10k_noearn",
+        "rows": 143982,
+        "bytes": 18101018,
+        "sha256": "61a8a4c162c2722240f2d43df82a091f107bb35ed7246ea212311bc0d238486d",
+        "mtime": "2026-08-17T08:45:28.684033+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_30_90_buf5_vol10k_noearn_xearn2.csv",
+        "run": "ff_quotes_30_90_buf5_vol10k_noearn_xearn2",
+        "rows": 64560,
+        "bytes": 9979651,
+        "sha256": "d61ab645e1f1b00a4542afdefc70ca6dc551cfb6f19131e6b6d11c6bae03007e",
+        "mtime": "2026-08-13T15:56:17.402970+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_60_90_buf5.csv",
+        "run": "ff_quotes_60_90_buf5",
+        "rows": 57282,
+        "bytes": 4286674,
+        "sha256": "fcb46b5cdbfa793f8cf809f791534b6308e98a441981a18a79b84decf0c94e17",
+        "mtime": "2026-08-13T05:19:02.298920+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_60_90_buf5_vol10k.csv",
+        "run": "ff_quotes_60_90_buf5_vol10k",
+        "rows": 142386,
+        "bytes": 12567627,
+        "sha256": "80a6599649ee654a996be651dd8e76d2c157ad15090adee5349c34ba66080964",
+        "mtime": "2026-08-17T03:31:36.292873+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_60_90_buf5_vol10k_noearn.csv",
+        "run": "ff_quotes_60_90_buf5_vol10k_noearn",
+        "rows": 144031,
+        "bytes": 17715127,
+        "sha256": "4c49881e68e89f17723e2236b8e8af23224c59e0ff2cb51d6d905a62569ddf40",
+        "mtime": "2026-08-17T09:17:27.311653+00:00"
+      },
+      {
+        "file": "candidates_ff_quotes_60_90_buf5_vol10k_noearn_xearn2.csv",
+        "run": "ff_quotes_60_90_buf5_vol10k_noearn_xearn2",
+        "rows": 64571,
+        "bytes": 9817039,
+        "sha256": "690bce06bb3e32612fea5f627f678ddb9bd6d3cf654ad4968f8684b1bbc3a0a7",
+        "mtime": "2026-08-13T16:30:04.152754+00:00"
+      },
+      {
+        "file": "candidates_index_30_60_buf5.csv",
+        "run": "index_30_60_buf5",
+        "rows": 7992,
+        "bytes": 1382861,
+        "sha256": "bfa16307b77ad58f23cae8587327fd7127198e776bdf6c1f78540a5550ae9cb5",
+        "mtime": "2026-08-11T17:15:25.849536+00:00"
+      }
+    ],
+    "stage1": [
+      {
+        "file": "roundtrips_ff_30_60_buf5_chains.csv",
+        "run": "ff_30_60_buf5_chains",
+        "rows": 4696,
+        "bytes": 1156585,
+        "sha256": "1c49e0a23e1c624a560b0a86a43d754ab9fffb0b033d8887a5204bf58f71b410",
+        "mtime": "2026-08-12T18:29:28.934424+00:00"
+      },
+      {
+        "file": "roundtrips_ff_30_90_buf5_chains.csv",
+        "run": "ff_30_90_buf5_chains",
+        "rows": 305,
+        "bytes": 75531,
+        "sha256": "685b3f4b35e013064e61523517fae48d45f4464c368d9a1e286dfd2bfc7f586f",
+        "mtime": "2026-08-12T18:35:48.877325+00:00"
+      },
+      {
+        "file": "roundtrips_ff_60_90_buf5_chains.csv",
+        "run": "ff_60_90_buf5_chains",
+        "rows": 277,
+        "bytes": 68446,
+        "sha256": "97f93899524dbf46bb441cb917ac2b394c163c24ce6aff1fe241cb19bdde4b33",
+        "mtime": "2026-08-12T18:41:44.675768+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_60_buf5_quotes.csv",
+        "run": "ff_quotes_30_60_buf5_quotes",
+        "rows": 4117,
+        "bytes": 1009868,
+        "sha256": "f0d55948104fa1d4618f39d9c16e796c60d2ddafd20426783a86532452c201ec",
+        "mtime": "2026-08-13T05:08:46.329772+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_60_buf5_vol10k_noearn_quotes.csv",
+        "run": "ff_quotes_30_60_buf5_vol10k_noearn_quotes",
+        "rows": 25932,
+        "bytes": 6395264,
+        "sha256": "4b57cdefbe3e6daf81cc66bdbf966271a0c816f91339da3e029842719ea8a269",
+        "mtime": "2026-08-17T08:08:36.629435+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_60_buf5_vol10k_noearn_xearn2_quotes.csv",
+        "run": "ff_quotes_30_60_buf5_vol10k_noearn_xearn2_quotes",
+        "rows": 10082,
+        "bytes": 2483831,
+        "sha256": "5b365dbbdb3462d3db589346f0b0b20743b11ba801ba9b82d87a2f461741c9f2",
+        "mtime": "2026-08-13T15:20:17.918925+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_60_buf5_vol10k_quotes.csv",
+        "run": "ff_quotes_30_60_buf5_vol10k_quotes",
+        "rows": 11086,
+        "bytes": 2735059,
+        "sha256": "d617d57096c9dcd56382d860fb764b5378cbae692c12e7041a27b656845a73c3",
+        "mtime": "2026-08-17T02:54:51.618188+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_90_buf5_quotes.csv",
+        "run": "ff_quotes_30_90_buf5_quotes",
+        "rows": 282,
+        "bytes": 69482,
+        "sha256": "6af9b8df06f4c85b716bb2c991fd5ecda4b38fcfbebe8f44c8c0513981e2865c",
+        "mtime": "2026-08-13T05:14:05.349396+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_90_buf5_vol10k_noearn_quotes.csv",
+        "run": "ff_quotes_30_90_buf5_vol10k_noearn_quotes",
+        "rows": 24074,
+        "bytes": 5889911,
+        "sha256": "b9f1018308b1ffd50f03dcb902b32d1b6faabb68170ce26c7f46fae7b429944f",
+        "mtime": "2026-08-17T08:47:31.970371+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_90_buf5_vol10k_noearn_xearn2_quotes.csv",
+        "run": "ff_quotes_30_90_buf5_vol10k_noearn_xearn2_quotes",
+        "rows": 10395,
+        "bytes": 2541982,
+        "sha256": "646589ca0da36918741687d7749461da6c58dde37aaef5af8e66b1f2ffbf5a03",
+        "mtime": "2026-08-13T15:57:12.332964+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_30_90_buf5_vol10k_quotes.csv",
+        "run": "ff_quotes_30_90_buf5_vol10k_quotes",
+        "rows": 3756,
+        "bytes": 921835,
+        "sha256": "2aea78fca17bd7997447ca71380f25a973c07afe9110a9767f41a66e6f2b119d",
+        "mtime": "2026-08-17T03:14:19.291138+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_60_90_buf5_quotes.csv",
+        "run": "ff_quotes_60_90_buf5_quotes",
+        "rows": 254,
+        "bytes": 63332,
+        "sha256": "ad34ba6674d7a707a44a3c44cbf8784b7c9f15c116ee46c04bdba46f04b17b4c",
+        "mtime": "2026-08-13T05:19:07.111902+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_60_90_buf5_vol10k_noearn_quotes.csv",
+        "run": "ff_quotes_60_90_buf5_vol10k_noearn_quotes",
+        "rows": 24397,
+        "bytes": 6011861,
+        "sha256": "9775d3944e625c3d88a0583b9444392611d23ce1db85d3fd6419d2310d4cbd82",
+        "mtime": "2026-08-17T09:19:29.731037+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_60_90_buf5_vol10k_noearn_xearn2_quotes.csv",
+        "run": "ff_quotes_60_90_buf5_vol10k_noearn_xearn2_quotes",
+        "rows": 10548,
+        "bytes": 2599879,
+        "sha256": "9053adb722a226d91b5167021f204910c62fc169c72f5e2a42b5ebbb8fcea65e",
+        "mtime": "2026-08-13T16:30:58.515781+00:00"
+      },
+      {
+        "file": "roundtrips_ff_quotes_60_90_buf5_vol10k_quotes.csv",
+        "run": "ff_quotes_60_90_buf5_vol10k_quotes",
+        "rows": 2966,
+        "bytes": 729979,
+        "sha256": "7697d3b75430ac9727b3d724003cc59ce7890acccea347a2e12fb5b6e6d12862",
+        "mtime": "2026-08-17T03:31:55.028074+00:00"
+      }
+    ]
+  }
+}
